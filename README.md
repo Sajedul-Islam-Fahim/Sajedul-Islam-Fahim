@@ -30,11 +30,10 @@ class SajedulIslamFahim extends SoftwareEngineer
     public string $location   = 'Dhaka, Bangladesh 🇧🇩';
     public string $role       = 'Full-Stack Software Engineer';
     public string $focus      = 'Laravel · Fintech · Payment Systems · REST APIs';
-    public int    $experience = 2; // years+
+    public int    $experience = 3; // years+
 
     public array $currentlyWorking = [
-        'AppDevs'    => 'Fintech & investment platforms',
-        'Opexcoders' => 'Full-stack client projects (remote)',
+        'iBox Lab'    => 'Travel & booking platforms',
     ];
 
     public array $currentlyLearning = ['Next.js', 'Advanced System Design'];
@@ -100,7 +99,8 @@ class SajedulIslamFahim extends SoftwareEngineer
 ## 💼 Work Experience
 
 ```
-AppDevs          Software Engineer          Sep 2023 – Present   Dhaka, BD
+iBox Lab         Software Engineer          Aug 2026 - Present Dhaka, BD
+AppDevs          Software Engineer          Sep 2023 – June 2026   Dhaka, BD
 Opexcoders       Software Engineer          Jan 2021 – Present   Remote
 ```
 
