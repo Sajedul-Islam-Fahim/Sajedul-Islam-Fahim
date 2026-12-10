@@ -83,7 +83,7 @@ class SajedulIslamFahim extends SoftwareEngineer
 
 ## 🚀 Featured Projects
 
-> Full project details → **[sajedul-islam-fahim.github.io/portfolio](https://sajedul-islam-fahim.github.io/portfolio)**
+> Full project details → **[sajedul-islam-fahim.github.io/portfolio](https://sajedul-islam-fahim.github.io)**
 
 | Project | Type | Stack | Live |
 |--------|------|-------|------|
