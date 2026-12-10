@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/sajedul-islam-fahim-421408182/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<p align="center">I turn business ideas into products that take real money: wallets, investment platforms, booking and streaming apps,<br>each with a website, an admin panel and mobile apps. Working with companies and founders, remote or on-site.</p>
+<p align="center">I turn business ideas into products that take real money: wallets, investment platforms, booking and streaming apps, each with a website, an admin panel and mobile apps. Working with companies and founders, remote or on-site.</p>
 
 <br>
 
